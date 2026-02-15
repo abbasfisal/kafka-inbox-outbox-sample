@@ -1,0 +1,16 @@
+.idea/
+storage
+
+#./uploads
+#uploads/*
+/tmp
+
+tmp/*
+.env
+cmd/http/storage/*
+
+#shop assets
+/assets/shop/css/main.css
+#end shop assets
+
+/internal/database/mysql/dbconfig.yml
